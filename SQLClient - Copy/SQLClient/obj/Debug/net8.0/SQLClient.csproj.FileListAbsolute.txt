@@ -1,0 +1,42 @@
+D:\2_FPT\PRN222\WS\SQLClient\SQLClient\bin\Debug\net8.0\SQLClient.exe
+D:\2_FPT\PRN222\WS\SQLClient\SQLClient\bin\Debug\net8.0\SQLClient.deps.json
+D:\2_FPT\PRN222\WS\SQLClient\SQLClient\bin\Debug\net8.0\SQLClient.runtimeconfig.json
+D:\2_FPT\PRN222\WS\SQLClient\SQLClient\bin\Debug\net8.0\SQLClient.dll
+D:\2_FPT\PRN222\WS\SQLClient\SQLClient\bin\Debug\net8.0\SQLClient.pdb
+D:\2_FPT\PRN222\WS\SQLClient\SQLClient\obj\Debug\net8.0\SQLClient.GeneratedMSBuildEditorConfig.editorconfig
+D:\2_FPT\PRN222\WS\SQLClient\SQLClient\obj\Debug\net8.0\SQLClient.AssemblyInfoInputs.cache
+D:\2_FPT\PRN222\WS\SQLClient\SQLClient\obj\Debug\net8.0\SQLClient.AssemblyInfo.cs
+D:\2_FPT\PRN222\WS\SQLClient\SQLClient\obj\Debug\net8.0\SQLClient.csproj.CoreCompileInputs.cache
+D:\2_FPT\PRN222\WS\SQLClient\SQLClient\obj\Debug\net8.0\SQLClient.dll
+D:\2_FPT\PRN222\WS\SQLClient\SQLClient\obj\Debug\net8.0\refint\SQLClient.dll
+D:\2_FPT\PRN222\WS\SQLClient\SQLClient\obj\Debug\net8.0\SQLClient.pdb
+D:\2_FPT\PRN222\WS\SQLClient\SQLClient\obj\Debug\net8.0\SQLClient.genruntimeconfig.cache
+D:\2_FPT\PRN222\WS\SQLClient\SQLClient\obj\Debug\net8.0\ref\SQLClient.dll
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient\SQLClient\bin\Debug\net8.0\SQLClient.exe
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient\SQLClient\bin\Debug\net8.0\SQLClient.deps.json
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient\SQLClient\bin\Debug\net8.0\SQLClient.runtimeconfig.json
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient\SQLClient\bin\Debug\net8.0\SQLClient.dll
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient\SQLClient\bin\Debug\net8.0\SQLClient.pdb
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient\SQLClient\obj\Debug\net8.0\SQLClient.GeneratedMSBuildEditorConfig.editorconfig
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient\SQLClient\obj\Debug\net8.0\SQLClient.AssemblyInfoInputs.cache
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient\SQLClient\obj\Debug\net8.0\SQLClient.AssemblyInfo.cs
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient\SQLClient\obj\Debug\net8.0\SQLClient.csproj.CoreCompileInputs.cache
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient\SQLClient\obj\Debug\net8.0\SQLClient.dll
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient\SQLClient\obj\Debug\net8.0\refint\SQLClient.dll
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient\SQLClient\obj\Debug\net8.0\SQLClient.pdb
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient\SQLClient\obj\Debug\net8.0\SQLClient.genruntimeconfig.cache
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient\SQLClient\obj\Debug\net8.0\ref\SQLClient.dll
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient - Copy\SQLClient\bin\Debug\net8.0\SQLClient.exe
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient - Copy\SQLClient\bin\Debug\net8.0\SQLClient.deps.json
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient - Copy\SQLClient\bin\Debug\net8.0\SQLClient.runtimeconfig.json
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient - Copy\SQLClient\bin\Debug\net8.0\SQLClient.dll
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient - Copy\SQLClient\bin\Debug\net8.0\SQLClient.pdb
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient - Copy\SQLClient\obj\Debug\net8.0\SQLClient.GeneratedMSBuildEditorConfig.editorconfig
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient - Copy\SQLClient\obj\Debug\net8.0\SQLClient.AssemblyInfoInputs.cache
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient - Copy\SQLClient\obj\Debug\net8.0\SQLClient.AssemblyInfo.cs
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient - Copy\SQLClient\obj\Debug\net8.0\SQLClient.csproj.CoreCompileInputs.cache
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient - Copy\SQLClient\obj\Debug\net8.0\SQLClient.dll
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient - Copy\SQLClient\obj\Debug\net8.0\refint\SQLClient.dll
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient - Copy\SQLClient\obj\Debug\net8.0\SQLClient.pdb
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient - Copy\SQLClient\obj\Debug\net8.0\SQLClient.genruntimeconfig.cache
+D:\Edu\FU\SP26\PRN222\A_BinhNV5\PRN222\network\SQLClient - Copy\SQLClient\obj\Debug\net8.0\ref\SQLClient.dll
